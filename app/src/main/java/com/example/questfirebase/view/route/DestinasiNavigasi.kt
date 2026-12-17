@@ -1,3 +1,7 @@
+
 package com.example.questfirebase.view.route
 
-annotation class DestinasiNavigasi()
+interface DestinasiNavigasi {
+    val route: String
+    val titleRes: Int
+}
