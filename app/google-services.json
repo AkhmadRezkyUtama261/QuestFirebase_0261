@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "205249384836",
+    "project_id": "fir-matkul-pam",
+    "storage_bucket": "fir-matkul-pam.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:205249384836:android:eb8b97c048aac88f0d4dd1",
+        "android_client_info": {
+          "package_name": "com.example.questfirebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD6XOE66aDzUnZiVIWUVGe95ZkyYL80imQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
